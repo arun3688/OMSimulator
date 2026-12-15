@@ -33,6 +33,7 @@ set(OM_OMS_TESTSUITE_RESOURCES_FMUS
         ${CMAKE_CURRENT_SOURCE_DIR}/Modelica.Blocks.Continuous.Integrator
         ${CMAKE_CURRENT_SOURCE_DIR}/Modelica.Blocks.Math.Add
         ${CMAKE_CURRENT_SOURCE_DIR}/Modelica.Blocks.Math.Add3
+        ${CMAKE_CURRENT_SOURCE_DIR}/Modelica.Blocks.Math.Division
         ${CMAKE_CURRENT_SOURCE_DIR}/Modelica.Blocks.Math.Feedback
         ${CMAKE_CURRENT_SOURCE_DIR}/Modelica.Blocks.Math.Gain
         ${CMAKE_CURRENT_SOURCE_DIR}/Modelica.Blocks.Math.Product

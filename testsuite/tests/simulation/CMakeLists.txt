@@ -25,6 +25,7 @@ oms_add_test(
   LinearTransformation2.py
   LinearTransformation3.py
   LinearTransformation4.py
+  LoopInitialGuess1.py
   ParameterMapping1.py
   ParameterMapping2.py
   PIController.py

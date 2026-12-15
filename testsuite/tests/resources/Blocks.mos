@@ -9,6 +9,7 @@ buildModelFMU(Modelica.Blocks.Sources.Constant, version="2.0", fmuType="me_cs", 
 buildModelFMU(Modelica.Blocks.Sources.Sine, version="2.0", fmuType="me_cs", fileNamePrefix="Modelica.Blocks.Sources.Sine", platforms={"x86_64-linux-gnu docker run multiarch/crossbuild","x86_64-w64-mingw32 docker run multiarch/crossbuild"}); getErrorString();
 buildModelFMU(Modelica.Blocks.Sources.Step, version="2.0", fmuType="me_cs", fileNamePrefix="Modelica.Blocks.Sources.Step", platforms={"x86_64-linux-gnu docker run multiarch/crossbuild","x86_64-w64-mingw32 docker run multiarch/crossbuild"}); getErrorString();
 buildModelFMU(Modelica.Blocks.Math.Add3, version="2.0", fmuType="me_cs", fileNamePrefix="Modelica.Blocks.Math.Add3", platforms={"x86_64-linux-gnu docker run multiarch/crossbuild","x86_64-w64-mingw32 docker run multiarch/crossbuild"}); getErrorString();
+buildModelFMU(Modelica.Blocks.Math.Division, version="2.0", fmuType="me_cs", fileNamePrefix="Modelica.Blocks.Math.Division", platforms={"x86_64-linux-gnu docker run multiarch/crossbuild","x86_64-w64-mingw32 docker run multiarch/crossbuild"}); getErrorString();
 buildModelFMU(Modelica.Blocks.Nonlinear.Limiter, version="2.0", fmuType="me_cs", fileNamePrefix="Modelica.Blocks.Nonlinear.Limiter", platforms={"x86_64-linux-gnu docker run multiarch/crossbuild","x86_64-w64-mingw32 docker run multiarch/crossbuild"}); getErrorString();
 buildModelFMU(Modelica.Blocks.Continuous.Integrator, version="2.0", fmuType="me_cs", fileNamePrefix="Modelica.Blocks.Continuous.Integrator", platforms={"x86_64-linux-gnu docker run multiarch/crossbuild","x86_64-w64-mingw32 docker run multiarch/crossbuild"}); getErrorString();
 
@@ -21,5 +22,6 @@ system("zip -qd Modelica.Blocks.Sources.Constant.fmu sources/* && unzip -o Model
 system("zip -qd Modelica.Blocks.Sources.Sine.fmu sources/* && unzip -o Modelica.Blocks.Sources.Sine.fmu -d Modelica.Blocks.Sources.Sine/");
 system("zip -qd Modelica.Blocks.Sources.Step.fmu sources/* && unzip -o Modelica.Blocks.Sources.Step.fmu -d Modelica.Blocks.Sources.Step/");
 system("zip -qd Modelica.Blocks.Math.Add3.fmu sources/* && unzip -o Modelica.Blocks.Math.Add3.fmu -d Modelica.Blocks.Math.Add3/");
+system("zip -qd Modelica.Blocks.Math.Division.fmu sources/* && unzip -o Modelica.Blocks.Math.Division.fmu -d Modelica.Blocks.Math.Division/");
 system("zip -qd Modelica.Blocks.Nonlinear.Limiter.fmu sources/* && unzip -o Modelica.Blocks.Nonlinear.Limiter.fmu -d Modelica.Blocks.Nonlinear.Limiter/");
 system("zip -qd Modelica.Blocks.Continuous.Integrator.fmu sources/* && unzip -o Modelica.Blocks.Continuous.Integrator.fmu -d Modelica.Blocks.Continuous.Integrator/");
